@@ -372,10 +372,15 @@
         .home-bio { max-width: 800px; margin: 0 auto 40px; }
         .home-bio p + p { margin-top: 18px; }
         .research-card h3 { margin-top: 0; }
+        .research-beliefs h2 { margin-top: 1.25rem; }
+        .belief-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
         .older-updates { margin-top: 22px; }
         .older-updates summary { cursor: pointer; font-weight: 600; color: var(--accent-blue); padding: 10px 0; }
         .older-updates[open] summary { margin-bottom: 14px; }
         .nav-container { max-width: 1240px; }
+        @media (max-width: 900px) {
+            .belief-grid { grid-template-columns: 1fr; }
+        }
         @media (max-width: 600px) {
             .hero { padding-left: 0; padding-right: 0; }
             .research-grid { grid-template-columns: 1fr; gap: 16px; }
@@ -497,7 +502,26 @@
 
 
         <section id="research" class="tab-content">
-            <h1>Research Areas</h1>
+            <h1>Research</h1>
+            <section class="research-beliefs" aria-labelledby="beliefs-title">
+                <h2 id="beliefs-title">What I believe</h2>
+                <div class="research-grid belief-grid">
+                    <div class="research-card">
+                        <h3>Better learning starts with better data structure.</h3>
+                        <p>Infrastructure data are scattered across sensors, records, and organizations. How we organize these observations—and represent relationships among people, places, and resources—shapes what models can learn. I believe building that structure is a central part of building useful AI.</p>
+                    </div>
+                    <div class="research-card">
+                        <h3>Data fusion gives us a fuller view of a system.</h3>
+                        <p>A camera shows movement. A wearable sensor captures what someone experiences. Operational records describe tasks and resources. I believe multimodal data fusion is essential to understanding systems that no single data source can fully describe.</p>
+                    </div>
+                    <div class="research-card">
+                        <h3>AI must work within the physical world.</h3>
+                        <p>Infrastructure involves people, materials, equipment, and spaces. Decisions must account for physical constraints and changing conditions. I believe learning systems need a close connection to sensing, simulation, and real-world testing so their predictions can support decisions in practice.</p>
+                    </div>
+                </div>
+            </section>
+
+            <h2>Research areas</h2>
             <p>My research focuses on two connected themes: human movement and work with limited resources. I combine sensing, machine learning, and simulation to understand what is happening, predict what comes next, and compare possible responses.</p>
 
             <div class="research-grid">
