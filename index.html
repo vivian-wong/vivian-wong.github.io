@@ -71,7 +71,10 @@
             font-weight: 700;
             font-size: 1.1rem;
             padding: 15px 0;
+            text-decoration: none;
         }
+
+        .nav-brand:hover { color: #fff; }
 
         .nav-links {
             display: flex;
@@ -385,7 +388,7 @@
 
     <nav class="navbar">
         <div class="nav-container">
-            <div class="nav-brand">Vivian Wong</div>
+            <a href="./" class="nav-brand">Vivian Wong</a>
             <div class="menu-toggle" onclick="toggleMenu()"><i class="fas fa-bars"></i></div>
             <ul class="nav-links" id="navLinks">
                 <li><button onclick="openTab(event, 'home')" class="tab-link active">Home</button></li>
