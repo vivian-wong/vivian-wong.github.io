@@ -345,7 +345,7 @@
         }
 
         /* --- RESPONSIVE --- */
-        @media (max-width: 768px) {
+        @media (max-width: 1100px) {
             .nav-links {
                 display: none;
                 flex-direction: column;
@@ -363,6 +363,21 @@
             
             .course-card { flex-direction: column; align-items: flex-start; gap: 10px; }
             .hero h1 { font-size: 1.8rem; }
+        }
+        /* Research overview and compact updates. */
+        .hero .mission { font-style: normal; max-width: 760px; }
+        .home-overview > h2 { margin-top: 0; }
+        .research-card h3 { margin-top: 0; }
+        .overview-note { margin-top: 22px; }
+        .older-updates { margin-top: 22px; }
+        .older-updates summary { cursor: pointer; font-weight: 600; color: var(--accent-blue); padding: 10px 0; }
+        .older-updates[open] summary { margin-bottom: 14px; }
+        .nav-container { max-width: 1240px; }
+        @media (max-width: 600px) {
+            .hero { padding-left: 0; padding-right: 0; }
+            .research-grid { grid-template-columns: 1fr; gap: 16px; }
+            .research-card { padding: 20px; }
+            .news-item { flex-direction: column; gap: 4px; }
         }
     </style>
 </head>
@@ -399,7 +414,7 @@
                     Department of Urban and Regional Planning (50%)</span>
                 </div>
                 <p class="mission">
-                    My research connects sensing, AI, and simulation to help people and engineering systems adapt to changing conditions.
+                    I use sensing, AI, and simulation to study how people move through cities and how to organize work when resources are limited.
                 </p>
                 <div class="hero-icons">
                     <a href="https://scholar.google.com/citations?user=lKWigagAAAAJ&hl=en" title="Google Scholar"><i class="ai ai-google-scholar-square"></i></a>
@@ -409,27 +424,45 @@
                 </div>
             </div>
 
+            <section class="home-overview" aria-labelledby="overview-title">
+                <h2 id="overview-title">What I study</h2>
+                <p>My work focuses on two questions:</p>
+                <div class="research-grid">
+                    <div class="research-card">
+                        <h3>How do people move through cities?</h3>
+                        <p>I study pedestrian crowds, cyclist behavior, and wheelchair accessibility to understand how streets and public spaces shape movement.</p>
+                    </div>
+                    <div class="research-card">
+                        <h3>How should we organize work when resources are limited?</h3>
+                        <p>I develop models for scheduling factory operations and rebuilding homes after disasters, where workers, equipment, and materials must be shared.</p>
+                    </div>
+                </div>
+                <p class="overview-note">Across these areas, I use observations to build models and simulation to compare decisions as conditions change.</p>
+            </section>
+
             <h2>Recent Updates</h2>
             <div class="news-item">
                 <span class="news-date">Nov 2026</span>
-                <p>New preprint, "CodeWAM: A Code World Action Model for End-to-End Autonomous Driving," on incorporating executable code into driving world models for end-to-end autonomous driving, posted to <strong><a href="https://arxiv.org/abs/2611.32483">arXiv</a></strong>.</p>
+                <p><a href="https://arxiv.org/abs/2611.32483">CodeWAM</a>, our new preprint, uses executable code in world models for autonomous driving.</p>
             </div>
             <div class="news-item">
                 <span class="news-date">Nov 2026</span>
-                <p>New preprint, "GateTrace: Where Do Crowd Crossings Go Missing Under Occlusion?," on locating missed pedestrian crossings under occlusion in crowd tracking, posted to <strong><a href="https://arxiv.org/abs/2611.26388">arXiv</a></strong>.</p>
+                <p><a href="https://arxiv.org/abs/2611.26388">GateTrace</a>, our new preprint, examines where crowd tracking misses pedestrian crossings when people are hidden from view.</p>
             </div>
             <div class="news-item">
                 <span class="news-date">Oct 2026</span>
-                <p>New preprint, "Classifying Urban Locations by Cyclist Facility Usage and Directional Alignment: A Validated Camera-Based Framework from Multi-Site Observations," on camera-based classification of cyclist facility usage and wrong-way riding, posted to <strong><a href="https://arxiv.org/abs/2610.38045">arXiv</a></strong>. <strong>Update:</strong> Accepted for presentation at the <strong>106th Transportation Research Board (TRB) Annual Meeting 2027</strong>.</p>
+                <p>Our <a href="https://arxiv.org/abs/2610.38045">camera-based study of cyclist facility use and wrong-way riding</a> is available as a preprint and accepted for presentation at TRB 2027.</p>
             </div>
             <div class="news-item">
                 <span class="news-date">Sept 2026</span>
-                <p>New preprint, "Measuring Decision-Scale Use in Tool-Augmented LLMs", introducing a contrastive urban benchmark for tool-augmented language models, posted to <strong><a href="https://arxiv.org/abs/2609.16607">arXiv</a></strong>. <strong>Update:</strong> Accepted to the COLM 2026 AI Measurement Science (AIMS) Workshop (non-archival).</p>
+                <p>Our <a href="https://arxiv.org/abs/2609.16607">benchmark for tool-augmented language models</a> tests how they use information at different urban decision scales. Accepted to the COLM 2026 AI Measurement Science Workshop (non-archival).</p>
             </div>
             <div class="news-item">
                 <span class="news-date">July 2026</span>
-                <p>New preprint, "Do VLMs See What Sensors Feel?", on expert-guided wheelchair accessibility assessment from street view, posted to <strong><a href="https://arxiv.org/abs/2606.07642">arXiv</a></strong>. <strong>Update:</strong> Accepted to <strong><a href="https://openreview.net/forum?id=Bxwaxo2SYo">IEEE/CVF WACV 2027</a></strong>.</p>
+                <p><a href="https://arxiv.org/abs/2606.07642">Do VLMs See What Sensors Feel?</a>, our study of wheelchair accessibility assessment from street view, is <a href="https://openreview.net/forum?id=Bxwaxo2SYo">accepted to IEEE/CVF WACV 2027</a>.</p>
             </div>
+            <details class="older-updates">
+                <summary>Earlier updates</summary>
             <div class="news-item">
                 <span class="news-date">May 2026</span>
                 <p>Guest speaker at <strong>Montgomery Blair High School</strong> on "Modeling and Learning Manufacturing and Facility Management: A Spatio-Temporal Graph Approach."</p>
@@ -470,38 +503,29 @@
                 <span class="news-date">Dec 2024</span>
                 <p>Paper on data-driven predictive modeling of pedestrian crowd flow accepted to <strong>IEEE Big Data 2024</strong> (Washington, DC).</p>
             </div>
+            </details>
         </section>
 
 
         <section id="research" class="tab-content">
             <h1>Research Areas</h1>
-            <p>Sensing, AI, and simulation for adaptive decisions in physical and socio-technical systems, connecting observations to timely responses as conditions and resource availability change.</p>
-                <div class="pipeline-vertical">
-                    <div class="pipeline-step"><strong>Data Ingest</strong> (Sensing/IoT)</div>
-                    <div class="pipeline-arrow">&#8595;</div>
-                    <div class="pipeline-step"><strong>Modeling</strong> (Machine Learning)</div>
-                    <div class="pipeline-arrow">&#8595;</div>
-                    <div class="pipeline-step"><strong>Evaluation</strong> with test dataset</div>
-                    <div class="pipeline-arrow">&#8595;</div>
-                    <div class="pipeline-step"><strong>Deployment/Monitoring</strong> in simulators or real-world testbeds</div>
-                </div>
-            <p>My research focuses on two connected areas:</p>
+            <p>I study how people move through built environments and how work gets scheduled when resources are limited. My research combines sensing, machine learning, and simulation to understand what is happening, predict what comes next, and compare possible responses.</p>
 
             <div class="research-grid">
                 <div class="research-card">
                     <div class="card-icon">
                         <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
                     </div>
-                    <h3>Smart manufacturing, operations, and logistics</h3>
-                    <p>Graph representations, reinforcement learning, and simulation for manufacturing dispatch, resource allocation, and post-disaster reconstruction.</p>
+                    <h3>Manufacturing and disaster recovery</h3>
+                    <p>What should happen next when several tasks need the same workers, equipment, or materials? I develop scheduling and resource allocation models for factory operations and post-disaster housing reconstruction. My methods include graph models, reinforcement learning, and simulation.</p>
                 </div>
 
                 <div class="research-card">
                     <div class="card-icon">
                          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16Z"></path><path d="M12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"></path><path d="M12 2v2"></path><path d="M12 22v-2"></path><path d="m17 20.66-1-1.73"></path><path d="M11 10.27 7 3.34"></path><path d="m20.66 17-1.73-1"></path><path d="m3.34 7 1.73 1"></path><path d="M14 12h8"></path><path d="M2 12h2"></path><path d="m20.66 7-1.73 1"></path><path d="m3.34 17 1.73-1"></path><path d="m17 3.34-1 1.73"></path><path d="m11 13.73-4 6.93"></path></svg>
                     </div>
-                    <h3>Human mobility and accessible built environments</h3>
-                    <p>Multimodal sensing and machine learning for wheelchair accessibility assessment, pedestrian crowd forecasting, and understanding how physical conditions shape human movement.</p>
+                    <h3>Human movement and accessibility</h3>
+                    <p>How do streets and public spaces affect the people moving through them? I use cameras, sensors, and machine learning to forecast pedestrian crowds, study cyclist behavior, and assess wheelchair accessibility.</p>
                 </div>
             </div>
 
@@ -660,7 +684,7 @@
 
         <section id="teaching" class="tab-content">
             <h1>Teaching</h1>
-            <p style="margin-bottom: 20px;">I believe in providing students with an adaptable, interdisciplinary skillset through hands-on labs and intuitive understanding of engineering systems, and quantitative input-output analysis.</p>
+            <p style="margin-bottom: 20px;">I teach students to understand engineering systems by building models, working with data, and testing ideas in hands-on labs.</p>
 
             <div class="course-card">
                 <div>
@@ -869,7 +893,7 @@
             
             if(evt) evt.currentTarget.className += " active";
             
-            if(window.innerWidth <= 768) {
+            if(window.innerWidth <= 1100) {
                 document.getElementById("navLinks").classList.remove("show");
             }
             window.scrollTo(0,0);
